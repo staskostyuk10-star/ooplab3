@@ -1,0 +1,14 @@
+C:\Users\Dell\Desktop\labor\ooplab3\ArrayTask3\obj\Debug\net9.0\ArrayTask3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\labor\ooplab3\ArrayTask3\obj\Debug\net9.0\ArrayTask3.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\labor\ooplab3\ArrayTask3\obj\Debug\net9.0\ArrayTask3.AssemblyInfo.cs
+C:\Users\Dell\Desktop\labor\ooplab3\ArrayTask3\obj\Debug\net9.0\ArrayTask3.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\labor\ooplab3\ArrayTask3\bin\Debug\net9.0\ArrayTask3.exe
+C:\Users\Dell\Desktop\labor\ooplab3\ArrayTask3\bin\Debug\net9.0\ArrayTask3.deps.json
+C:\Users\Dell\Desktop\labor\ooplab3\ArrayTask3\bin\Debug\net9.0\ArrayTask3.runtimeconfig.json
+C:\Users\Dell\Desktop\labor\ooplab3\ArrayTask3\bin\Debug\net9.0\ArrayTask3.dll
+C:\Users\Dell\Desktop\labor\ooplab3\ArrayTask3\bin\Debug\net9.0\ArrayTask3.pdb
+C:\Users\Dell\Desktop\labor\ooplab3\ArrayTask3\obj\Debug\net9.0\ArrayTask3.dll
+C:\Users\Dell\Desktop\labor\ooplab3\ArrayTask3\obj\Debug\net9.0\refint\ArrayTask3.dll
+C:\Users\Dell\Desktop\labor\ooplab3\ArrayTask3\obj\Debug\net9.0\ArrayTask3.pdb
+C:\Users\Dell\Desktop\labor\ooplab3\ArrayTask3\obj\Debug\net9.0\ArrayTask3.genruntimeconfig.cache
+C:\Users\Dell\Desktop\labor\ooplab3\ArrayTask3\obj\Debug\net9.0\ref\ArrayTask3.dll
